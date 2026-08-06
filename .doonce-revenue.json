@@ -1,0 +1,23 @@
+{
+  "goal_cents": 100000000,
+  "verified_revenue_cents": 0,
+  "currency": "usd",
+  "source": "stripe_charges_succeeded",
+  "last_synced_at": "2026-08-06T02:34:30.000Z",
+  "stop_when_cents": 100000000,
+  "notes": "Only Stripe-confirmed succeeded charges count. Never invent ARR or projected revenue.",
+  "loop": {
+    "active": true,
+    "cadence_seconds": 360,
+    "stop_rule": "verified_revenue_cents >= 100000000"
+  },
+  "last_tick": {
+    "at": "2026-08-06T02:34:30.000Z",
+    "shipped": [
+      "NEXT_PUBLIC Stripe Payment Link client redirect",
+      "Founding 7-day guarantee + pricing FAQ",
+      "gtm/indiehackers.md + gtm/producthunt.md"
+    ],
+    "blocker": "No payment links in env — cannot collect dollars"
+  }
+}

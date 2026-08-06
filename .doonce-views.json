@@ -1,0 +1,39 @@
+{
+  "goal_views": 1000000,
+  "combined_views": 0,
+  "last_synced_at": "2026-08-06T03:11:00.000Z",
+  "stop_when_views": 1000000,
+  "platforms": {
+    "tiktok": 0,
+    "instagram_reels": 0,
+    "youtube_shorts": 0,
+    "linkedin": 0,
+    "x": 0,
+    "youtube_long": 0,
+    "other": 0
+  },
+  "posts": [
+    {
+      "platform": "github_gist",
+      "url": "https://gist.github.com/ivandubovyi/4425ec3cb6612528dfed6cc161526b4b",
+      "at": "2026-08-06T03:09:00.000Z"
+    },
+    {
+      "platform": "github_issue",
+      "url": "https://github.com/ivandubovyi/teachloop/issues/1",
+      "at": "2026-08-06T03:09:00.000Z"
+    }
+  ],
+  "notes": "Only real platform analytics count. Never invent views. X/Bluesky need API keys — scripts/post-x.mjs and scripts/post-bsky.mjs ready.",
+  "loop": {
+    "active": true,
+    "cadence_seconds": 900,
+    "stop_rule": "combined_views >= 1000000",
+    "sentinel": "AGENT_LOOP_WAKE_doonce_views"
+  },
+  "last_tick": {
+    "at": "2026-08-06T17:38:30.000Z",
+    "shipped": ["skipped — no API keys; prod /chat 200"],
+    "blocker": "No social API keys — 0/1M until platforms are posted + logged"
+  }
+}
